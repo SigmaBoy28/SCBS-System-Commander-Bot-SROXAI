@@ -1,0 +1,1 @@
+A sleek computer manager bot that works completely offline and local to a system.
