@@ -1,0 +1,42 @@
+Background     → #050816
+Cards          → #10182B
+
+Primary Accent → #00F7FF (Cyan)
+Secondary      → #3B82FF (Blue)
+
+Success        → #00FF9D (Green)
+Warning        → #FFD600 (Yellow)
+Danger         → #FF3D6E (Red)
+
+Text           → White
+
+--bg-primary: #050816;
+--bg-secondary: #0B1020;
+--bg-card: #10182B;
+
+--neon-cyan: #00F7FF;
+--neon-cyan-soft: #5EFFF8;
+
+--neon-blue: #3B82FF;
+--neon-blue-soft: #73A8FF;
+
+--neon-green: #00FF9D;
+--neon-green-soft: #7DFFC7;
+
+--neon-yellow: #FFD600;
+--neon-yellow-soft: #FFE96A;
+
+--neon-red: #FF3D6E;
+--neon-red-soft: #FF7A99;
+
+--text-primary: #FFFFFF;
+--text-secondary: #B8C2D8;
+
+--neon-purple: #B026FF;
+--neon-purple-soft: #D07DFF;
+
+--neon-pink: #FF2ED1;
+--neon-pink-soft: #FF7AE6;
+
+--neon-orange: #FF7B00;
+--neon-orange-soft: #FFA64D;
